@@ -1,8 +1,8 @@
 {
   "uuid": "fistgirl",
   "name": "Fistgirl",
-  "description": "It grabs links from paste.fitgirl-repacks.site and then redirects direct download links to fdm",
-  "version": "1.0.3",
+  "description": "Extracts FuckingFast download links from fitgirl-repacks.site game pages, paste.fitgirl-repacks.site pastes, and direct fuckingfast.co URLs for FDM",
+  "version": "1.0.4",
   "icon": "icon.svg",
   "mediaParser": true,
   "mediaListParser": true,
